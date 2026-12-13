@@ -5,6 +5,15 @@
     "verdict": "APPROVE",
     "matched_rule": null,
     "reason": null,
+    "run_url": "https://github.com/decionis/policy-exchange/actions/runs/49139869568",
+    "at": "2026-12-13T17:21:31.315Z"
+  },
+  {
+    "action": "BRANCH",
+    "session": "eb9153fc-34b",
+    "verdict": "APPROVE",
+    "matched_rule": null,
+    "reason": null,
     "run_url": "https://github.com/decionis/policy-exchange/actions/runs/49139849391",
     "at": "2026-12-13T17:21:18.201Z"
   }
