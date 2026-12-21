@@ -1,0 +1,11 @@
+[
+  {
+    "action": "BRANCH",
+    "session": "24298abd-5ca",
+    "verdict": "APPROVE",
+    "matched_rule": null,
+    "reason": null,
+    "run_url": "https://github.com/decionis/policy-exchange/actions/runs/50748154438",
+    "at": "2026-12-21T07:05:05.700Z"
+  }
+]
