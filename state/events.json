@@ -5,6 +5,15 @@
     "verdict": "REJECT",
     "matched_rule": null,
     "reason": "Decionis block: Policy rule \"block_database_drop\" returned block.",
+    "run_url": "https://github.com/decionis/policy-exchange/actions/runs/51323220867",
+    "at": "2026-12-23T11:40:55.376Z"
+  },
+  {
+    "action": "DROP_DB",
+    "session": "2af6d2bb-232",
+    "verdict": "REJECT",
+    "matched_rule": null,
+    "reason": "Decionis block: Policy rule \"block_database_drop\" returned block.",
     "run_url": "https://github.com/decionis/policy-exchange/actions/runs/51314390746",
     "at": "2026-12-23T10:54:10.300Z"
   },
