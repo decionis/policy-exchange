@@ -1,9 +1,18 @@
 # Decionis Open-Policy Exchange
 
+> **The packs in `packs/` use a retired format.** No Decionis runtime, API, CLI
+> or MCP server loads `apiVersion: decionis.dev/v1`, `kind: PolicyPack`, and
+> decionis.com no longer lists these files. The policy packs Decionis evaluates
+> are published as schemas at
+> [decionis.com/schemas/policy/v1/packs](https://decionis.com/schemas/policy/v1/packs)
+> and described in the
+> [policy specification](https://docs.decionis.com/policy-spec#schemas). Write
+> your own policy with the [policy specification](https://docs.decionis.com/policy-spec).
+> The files stay here as a record; the [sandbox playground](#a-playground-not-just-a-catalogue) below is
+> still in use.
+
 Forkable policy packs for high-stakes automated actions — deploys, refunds,
-payouts, agent tool calls. Every pack here is rendered on
-[decionis.com/policy-exchange](https://decionis.com/policy-exchange); this
-repository is the same catalogue as files you can fork, diff and review.
+payouts, agent tool calls, in the retired format above.
 
 **53 packs across 26 surfaces** — Shopify, Salesforce, ServiceNow, GitHub
 Actions, Slack, Zapier, Make, n8n, LangChain, SAP, Workday, Claude Code,
